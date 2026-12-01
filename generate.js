@@ -19,9 +19,9 @@ const scramble = (x) => {
   return x >>> 0;
 };
 
-const LINES = 1000; // test first; then 75_000_000 for ~1 GB
+const LINES = 75_000_000; // ~1 GB. For a quick test: 1000
 
-const writeStream = fs.createWriteStream("IPv4_1k.txt");
+const writeStream = fs.createWriteStream("IPv4.txt");
 
 async function generate() {
   for (let i = 0; i < LINES; i++) {
