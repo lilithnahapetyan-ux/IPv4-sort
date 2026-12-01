@@ -1,4 +1,4 @@
-# IPv4-sort# IPv4 Sort
+IPv4 Sort
 
 Generates a ~1 GB file of unique random IPv4 addresses and sorts it with Node.js under a memory limit, using an external merge sort.
 
